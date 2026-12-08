@@ -1,0 +1,12 @@
+{
+  "name": "Teamdex",
+  "short_name": "Teamdex",
+  "description": "Your Pokémon teams from every game, in one clean archive.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6F6FA",
+  "theme_color": "#FFFFFF",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
